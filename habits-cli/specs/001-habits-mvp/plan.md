@@ -1,0 +1,2 @@
+# Plan — Hábitos MVP
+

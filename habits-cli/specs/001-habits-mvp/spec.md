@@ -1,0 +1,2 @@
+# Spec — Hábitos MVP
+

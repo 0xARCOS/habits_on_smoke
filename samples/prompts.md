@@ -1,0 +1,1 @@
+<!-- Prompt esencial de cada base de flujo SDD -->

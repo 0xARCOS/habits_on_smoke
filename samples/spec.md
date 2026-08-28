@@ -1,0 +1,1 @@
+<!-- Plantilla de especificación (RF en notación EARS) -->
